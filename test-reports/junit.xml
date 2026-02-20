@@ -1,0 +1,16 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="24.804774000000002">
+<testsuite name="test.spec.ts" timestamp="2026-02-20T03:04:32.349Z" hostname="chromium" tests="1" failures="0" skipped="0" time="4.842" errors="0">
+<testcase name="Hover footer items test" classname="test.spec.ts" time="4.842">
+<system-out>
+<![CDATA[[33m18[39m
+
+[[ATTACHMENT|../test-results/test-Hover-footer-items-test-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/test-Hover-footer-items-test-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/test-Hover-footer-items-test-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
